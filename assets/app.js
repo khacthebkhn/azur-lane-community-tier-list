@@ -368,15 +368,20 @@
     const [name, icon, augmentFlag] = info;
     const isAugment = augmentFlag === 1;
     const item = create("div", "gear-item");
-    const visual = create("div", "gear-visual", isAugment ? "A" : "✦");
-    if (!isAugment && icon) {
+    const visual = create("div", "gear-visual");
+    const placeholder = create("span", "", isAugment ? "A" : "✦");
+    visual.setAttribute("aria-hidden", "true");
+    visual.append(placeholder);
+    if (icon) {
       const image = document.createElement("img");
       image.alt = "";
       image.loading = "lazy";
       image.decoding = "async";
       image.referrerPolicy = "no-referrer";
-      image.src = `https://cdn.jsdelivr.net/gh/Driveskull/AzurLaneSKINS@main/images/equipment/${icon}.png`;
+      image.addEventListener("load", () => { placeholder.hidden = true; }, { once: true });
       image.addEventListener("error", () => { image.remove(); }, { once: true });
+      const iconDirectory = isAugment ? "spweapon" : "equips";
+      image.src = `https://azur-lane-regal.suchiguma.com/assets/icons/${iconDirectory}/${icon}.webp`;
       visual.append(image);
     }
     const copy = create("div", "gear-copy");

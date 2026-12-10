@@ -677,6 +677,10 @@ button.button {
   font-weight: 800;
 }
 
+.gear-visual > * {
+  grid-area: 1 / 1;
+}
+
 .gear-visual img {
   width: 100%;
   height: 100%;
