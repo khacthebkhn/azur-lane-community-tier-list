@@ -18,6 +18,7 @@ The site is generated from community-maintained Azur Lane data and is intended f
 - [REGAL](https://azur-lane-regal.suchiguma.com/) for community ratings, notes, equipment recommendations, and portraits for newly released ships
 - [Azur Lane Wiki](https://azurlane.koumakan.jp/) and current game data for ship information and level 125 statistics
 - [iujab/azurlane-images](https://github.com/iujab/azurlane-images) for remotely loaded ship portraits
+- [Biligame Azur Lane Wiki](https://wiki.biligame.com/blhx/舰船图鉴) and [Fernando2603/AzurLane](https://github.com/Fernando2603/AzurLane) for the December ship portraits
 
 ## GitHub Pages
 
